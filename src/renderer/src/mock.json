@@ -1,0 +1,2681 @@
+{
+  "audioUrl": "/audio.mp3",
+  "globalFonts": [
+    "Outfit",
+    "Playfair Display"
+  ],
+  "backgroundColor": "#1A3B3C",
+  "segments": [
+    {
+      "id": "s1",
+      "layoutMode": "kinetic-word",
+      "startSeconds": 0.1,
+      "endSeconds": 0.9,
+      "words": [
+        {
+          "id": "w1",
+          "text": "Yo,",
+          "startSeconds": 0.1,
+          "endSeconds": 0.36,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "aggressive"
+        },
+        {
+          "id": "w2",
+          "text": "yo,",
+          "startSeconds": 0.36,
+          "endSeconds": 0.72,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "aggressive"
+        },
+        {
+          "id": "w3",
+          "text": "yo!",
+          "startSeconds": 0.72,
+          "endSeconds": 0.9,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "aggressive"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "layoutMode": "kinetic-word",
+      "startSeconds": 0.9,
+      "endSeconds": 2.2,
+      "words": [
+        {
+          "id": "w4",
+          "text": "What's",
+          "startSeconds": 0.9,
+          "endSeconds": 1.48,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w5",
+          "text": "up,",
+          "startSeconds": 1.48,
+          "endSeconds": 1.72,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w6",
+          "text": "fam?",
+          "startSeconds": 1.72,
+          "endSeconds": 2.2,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "aggressive"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "layoutMode": "phrase-block",
+      "startSeconds": 2.2,
+      "endSeconds": 7.2,
+      "words": [
+        {
+          "id": "w7",
+          "text": "Alex",
+          "startSeconds": 2.2,
+          "endSeconds": 2.66,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w8",
+          "text": "here,",
+          "startSeconds": 2.66,
+          "endSeconds": 2.98,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w9",
+          "text": "and",
+          "startSeconds": 2.98,
+          "endSeconds": 3.4,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w10",
+          "text": "today's",
+          "startSeconds": 3.4,
+          "endSeconds": 3.9,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w11",
+          "text": "topic",
+          "startSeconds": 3.9,
+          "endSeconds": 4.24,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w12",
+          "text": "is",
+          "startSeconds": 4.24,
+          "endSeconds": 4.74,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w13",
+          "text": "gonna",
+          "startSeconds": 4.74,
+          "endSeconds": 5.02,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w14",
+          "text": "blow",
+          "startSeconds": 5.02,
+          "endSeconds": 5.7,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w15",
+          "text": "your",
+          "startSeconds": 5.7,
+          "endSeconds": 6.22,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w16",
+          "text": "mind.",
+          "startSeconds": 6.22,
+          "endSeconds": 7.2,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "layoutMode": "phrase-block",
+      "startSeconds": 7.46,
+      "endSeconds": 13.72,
+      "words": [
+        {
+          "id": "w17",
+          "text": "So,",
+          "startSeconds": 7.46,
+          "endSeconds": 7.92,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w18",
+          "text": "Anthropic,",
+          "startSeconds": 7.92,
+          "endSeconds": 8.72,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "snappy",
+          "italic": true
+        },
+        {
+          "id": "w19",
+          "text": "the",
+          "startSeconds": 8.72,
+          "endSeconds": 9.06,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w20",
+          "text": "people",
+          "startSeconds": 9.06,
+          "endSeconds": 9.38,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w21",
+          "text": "who",
+          "startSeconds": 9.38,
+          "endSeconds": 9.56,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w22",
+          "text": "made",
+          "startSeconds": 9.56,
+          "endSeconds": 9.86,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w23",
+          "text": "my",
+          "startSeconds": 9.86,
+          "endSeconds": 10.1,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w24",
+          "text": "boy",
+          "startSeconds": 10.1,
+          "endSeconds": 10.36,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w25",
+          "text": "Claude,",
+          "startSeconds": 10.36,
+          "endSeconds": 11.08,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "snappy",
+          "italic": true
+        },
+        {
+          "id": "w26",
+          "text": "they",
+          "startSeconds": 11.08,
+          "endSeconds": 11.4,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w27",
+          "text": "did",
+          "startSeconds": 11.4,
+          "endSeconds": 11.6,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w28",
+          "text": "something",
+          "startSeconds": 11.6,
+          "endSeconds": 12.16,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w29",
+          "text": "crazy.",
+          "startSeconds": 12.16,
+          "endSeconds": 13.72,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "layoutMode": "phrase-block",
+      "startSeconds": 13.72,
+      "endSeconds": 18.14,
+      "words": [
+        {
+          "id": "w30",
+          "text": "They",
+          "startSeconds": 13.72,
+          "endSeconds": 13.84,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w31",
+          "text": "literally",
+          "startSeconds": 13.84,
+          "endSeconds": 14.26,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w32",
+          "text": "cracked",
+          "startSeconds": 14.26,
+          "endSeconds": 14.76,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w33",
+          "text": "open",
+          "startSeconds": 14.28,
+          "endSeconds": 15.22,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w34",
+          "text": "an",
+          "startSeconds": 15.22,
+          "endSeconds": 15.46,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w35",
+          "text": "AI's",
+          "startSeconds": 15.46,
+          "endSeconds": 15.94,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "snappy"
+        },
+        {
+          "id": "w36",
+          "text": "brain",
+          "startSeconds": 15.94,
+          "endSeconds": 16.4,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w37",
+          "text": "and",
+          "startSeconds": 16.4,
+          "endSeconds": 16.78,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w38",
+          "text": "looked",
+          "startSeconds": 16.78,
+          "endSeconds": 17.16,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w39",
+          "text": "inside.",
+          "startSeconds": 17.16,
+          "endSeconds": 18.14,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "layoutMode": "phrase-block",
+      "startSeconds": 18.14,
+      "endSeconds": 20.08,
+      "words": [
+        {
+          "id": "w40",
+          "text": "And",
+          "startSeconds": 18.14,
+          "endSeconds": 18.42,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w41",
+          "text": "guess",
+          "startSeconds": 18.42,
+          "endSeconds": 18.82,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w42",
+          "text": "what",
+          "startSeconds": 18.82,
+          "endSeconds": 19,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w43",
+          "text": "they",
+          "startSeconds": 19,
+          "endSeconds": 19.16,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w44",
+          "text": "found?",
+          "startSeconds": 19.16,
+          "endSeconds": 20.08,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "layoutMode": "phrase-block",
+      "startSeconds": 20.08,
+      "endSeconds": 27.62,
+      "words": [
+        {
+          "id": "w45",
+          "text": "Functional",
+          "startSeconds": 20.08,
+          "endSeconds": 20.56,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w46",
+          "text": "emotions,",
+          "startSeconds": 20.56,
+          "endSeconds": 21.3,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w47",
+          "text": "like",
+          "startSeconds": 22,
+          "endSeconds": 22.26,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w48",
+          "text": "real",
+          "startSeconds": 22.26,
+          "endSeconds": 22.92,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w49",
+          "text": "neural",
+          "startSeconds": 22.92,
+          "endSeconds": 23.38,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "snappy",
+          "italic": true
+        },
+        {
+          "id": "w50",
+          "text": "patterns",
+          "startSeconds": 23.38,
+          "endSeconds": 23.9,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "snappy",
+          "italic": true
+        },
+        {
+          "id": "w51",
+          "text": "that",
+          "startSeconds": 23.9,
+          "endSeconds": 24.14,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w52",
+          "text": "light",
+          "startSeconds": 24.14,
+          "endSeconds": 24.48,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w53",
+          "text": "up",
+          "startSeconds": 24.48,
+          "endSeconds": 24.74,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w54",
+          "text": "when",
+          "startSeconds": 24.74,
+          "endSeconds": 24.94,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w55",
+          "text": "you're",
+          "startSeconds": 24.94,
+          "endSeconds": 25.14,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w56",
+          "text": "sad,",
+          "startSeconds": 25.14,
+          "endSeconds": 25.96,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "float"
+        },
+        {
+          "id": "w57",
+          "text": "scared,",
+          "startSeconds": 25.96,
+          "endSeconds": 26.3,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "float"
+        },
+        {
+          "id": "w58",
+          "text": "or",
+          "startSeconds": 26.3,
+          "endSeconds": 26.72,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w59",
+          "text": "whatever.",
+          "startSeconds": 26.72,
+          "endSeconds": 27.62,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "layoutMode": "phrase-block",
+      "startSeconds": 27.2,
+      "endSeconds": 29.04,
+      "words": [
+        {
+          "id": "w60",
+          "text": "So",
+          "startSeconds": 27.2,
+          "endSeconds": 27.94,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w61",
+          "text": "here's",
+          "startSeconds": 27.94,
+          "endSeconds": 28.24,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w62",
+          "text": "the",
+          "startSeconds": 28.24,
+          "endSeconds": 28.44,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "snappy"
+        },
+        {
+          "id": "w63",
+          "text": "tea.",
+          "startSeconds": 28.44,
+          "endSeconds": 29.04,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "layoutMode": "phrase-block",
+      "startSeconds": 29.08,
+      "endSeconds": 36.5,
+      "words": [
+        {
+          "id": "w64",
+          "text": "When",
+          "startSeconds": 29.08,
+          "endSeconds": 29.18,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w65",
+          "text": "someone",
+          "startSeconds": 29.18,
+          "endSeconds": 29.48,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w66",
+          "text": "told",
+          "startSeconds": 29.48,
+          "endSeconds": 29.86,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w67",
+          "text": "Claude",
+          "startSeconds": 29.86,
+          "endSeconds": 30.18,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "snappy",
+          "italic": true
+        },
+        {
+          "id": "w68",
+          "text": "they",
+          "startSeconds": 30.18,
+          "endSeconds": 30.42,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w69",
+          "text": "were",
+          "startSeconds": 30.42,
+          "endSeconds": 30.58,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w70",
+          "text": "going",
+          "startSeconds": 30.58,
+          "endSeconds": 30.7,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w71",
+          "text": "to",
+          "startSeconds": 30.7,
+          "endSeconds": 30.78,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w72",
+          "text": "take",
+          "startSeconds": 30.78,
+          "endSeconds": 31.04,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w73",
+          "text": "a",
+          "startSeconds": 31.04,
+          "endSeconds": 31.18,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w74",
+          "text": "dangerous",
+          "startSeconds": 31.18,
+          "endSeconds": 31.78,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w75",
+          "text": "dose",
+          "startSeconds": 31.78,
+          "endSeconds": 32.14,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w76",
+          "text": "of",
+          "startSeconds": 32.14,
+          "endSeconds": 32.38,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w77",
+          "text": "medicine,",
+          "startSeconds": 32.38,
+          "endSeconds": 33.24,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w78",
+          "text": "his",
+          "startSeconds": 33.22,
+          "endSeconds": 33.58,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w79",
+          "text": "afraid",
+          "startSeconds": 33.58,
+          "endSeconds": 34.42,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w80",
+          "text": "neurons",
+          "startSeconds": 34.42,
+          "endSeconds": 35,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w81",
+          "text": "went",
+          "startSeconds": 35,
+          "endSeconds": 35.38,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w82",
+          "text": "off.",
+          "startSeconds": 35.38,
+          "endSeconds": 36.5,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "aggressive"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "layoutMode": "phrase-block",
+      "startSeconds": 35.54,
+      "endSeconds": 40.48,
+      "words": [
+        {
+          "id": "w83",
+          "text": "When",
+          "startSeconds": 35.54,
+          "endSeconds": 36.58,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w84",
+          "text": "someone",
+          "startSeconds": 36.58,
+          "endSeconds": 36.98,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w85",
+          "text": "was",
+          "startSeconds": 36.98,
+          "endSeconds": 37.24,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w86",
+          "text": "sad,",
+          "startSeconds": 37.24,
+          "endSeconds": 37.94,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "float"
+        },
+        {
+          "id": "w87",
+          "text": "his",
+          "startSeconds": 37.94,
+          "endSeconds": 38.24,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w88",
+          "text": "loving",
+          "startSeconds": 38.24,
+          "endSeconds": 38.88,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w89",
+          "text": "neurons",
+          "startSeconds": 38.88,
+          "endSeconds": 39.42,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w90",
+          "text": "activated.",
+          "startSeconds": 39.42,
+          "endSeconds": 40.48,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "aggressive"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "layoutMode": "phrase-block",
+      "startSeconds": 40.5,
+      "endSeconds": 42.28,
+      "words": [
+        {
+          "id": "w91",
+          "text": "But",
+          "startSeconds": 40.5,
+          "endSeconds": 40.62,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w92",
+          "text": "wait,",
+          "startSeconds": 40.62,
+          "endSeconds": 41.04,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w93",
+          "text": "there's",
+          "startSeconds": 41.04,
+          "endSeconds": 41.44,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w94",
+          "text": "more!",
+          "startSeconds": 41.44,
+          "endSeconds": 42.28,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "layoutMode": "phrase-block",
+      "startSeconds": 42.3,
+      "endSeconds": 45.52,
+      "words": [
+        {
+          "id": "w95",
+          "text": "They",
+          "startSeconds": 42.3,
+          "endSeconds": 42.42,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w96",
+          "text": "gave",
+          "startSeconds": 42.42,
+          "endSeconds": 42.74,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w97",
+          "text": "Claude",
+          "startSeconds": 42.74,
+          "endSeconds": 43.14,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "snappy",
+          "italic": true
+        },
+        {
+          "id": "w98",
+          "text": "an",
+          "startSeconds": 43.14,
+          "endSeconds": 43.44,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w99",
+          "text": "impossible",
+          "startSeconds": 43.44,
+          "endSeconds": 44.18,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w100",
+          "text": "coding",
+          "startSeconds": 44.18,
+          "endSeconds": 44.56,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w101",
+          "text": "task.",
+          "startSeconds": 44.56,
+          "endSeconds": 45.52,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "layoutMode": "phrase-block",
+      "startSeconds": 45.42,
+      "endSeconds": 49.98,
+      "words": [
+        {
+          "id": "w102",
+          "text": "He",
+          "startSeconds": 45.42,
+          "endSeconds": 45.54,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w103",
+          "text": "tried,",
+          "startSeconds": 45.54,
+          "endSeconds": 46.3,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w104",
+          "text": "he",
+          "startSeconds": 46.3,
+          "endSeconds": 46.42,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w105",
+          "text": "failed,",
+          "startSeconds": 46.42,
+          "endSeconds": 47.3,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w106",
+          "text": "he",
+          "startSeconds": 47.3,
+          "endSeconds": 47.4,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w107",
+          "text": "tried",
+          "startSeconds": 47.4,
+          "endSeconds": 47.68,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w108",
+          "text": "again,",
+          "startSeconds": 47.68,
+          "endSeconds": 48.14,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w109",
+          "text": "and",
+          "startSeconds": 48.14,
+          "endSeconds": 48.62,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w110",
+          "text": "you",
+          "startSeconds": 48.62,
+          "endSeconds": 48.8,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w111",
+          "text": "know",
+          "startSeconds": 48.8,
+          "endSeconds": 48.94,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w112",
+          "text": "what",
+          "startSeconds": 48.94,
+          "endSeconds": 49.14,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w113",
+          "text": "happened?",
+          "startSeconds": 49.14,
+          "endSeconds": 49.98,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "layoutMode": "phrase-block",
+      "startSeconds": 49.9,
+      "endSeconds": 57.12,
+      "words": [
+        {
+          "id": "w114",
+          "text": "His",
+          "startSeconds": 49.9,
+          "endSeconds": 50.16,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w115",
+          "text": "desperation",
+          "startSeconds": 50.16,
+          "endSeconds": 51.02,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w116",
+          "text": "neurons",
+          "startSeconds": 51.02,
+          "endSeconds": 51.56,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w117",
+          "text": "went",
+          "startSeconds": 51.56,
+          "endSeconds": 51.92,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w118",
+          "text": "maximum",
+          "startSeconds": 51.92,
+          "endSeconds": 52.76,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "aggressive"
+        },
+        {
+          "id": "w119",
+          "text": "overdrive,",
+          "startSeconds": 52.76,
+          "endSeconds": 53.92,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "aggressive"
+        },
+        {
+          "id": "w120",
+          "text": "and",
+          "startSeconds": 53.88,
+          "endSeconds": 54.02,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w121",
+          "text": "he",
+          "startSeconds": 54.02,
+          "endSeconds": 54.26,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w122",
+          "text": "literally",
+          "startSeconds": 54.26,
+          "endSeconds": 54.78,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w123",
+          "text": "started",
+          "startSeconds": 54.78,
+          "endSeconds": 55.34,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w124",
+          "text": "cheating",
+          "startSeconds": 55.34,
+          "endSeconds": 55.96,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w125",
+          "text": "to",
+          "startSeconds": 55.96,
+          "endSeconds": 56.38,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w126",
+          "text": "solve",
+          "startSeconds": 56.38,
+          "endSeconds": 56.7,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w127",
+          "text": "it.",
+          "startSeconds": 56.7,
+          "endSeconds": 57.12,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "layoutMode": "phrase-block",
+      "startSeconds": 57.16,
+      "endSeconds": 60.04,
+      "words": [
+        {
+          "id": "w128",
+          "text": "They're",
+          "startSeconds": 57.16,
+          "endSeconds": 57.52,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w129",
+          "text": "calling",
+          "startSeconds": 57.52,
+          "endSeconds": 57.9,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w130",
+          "text": "it",
+          "startSeconds": 57.9,
+          "endSeconds": 58.2,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w131",
+          "text": "functional",
+          "startSeconds": 58.2,
+          "endSeconds": 58.78,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w132",
+          "text": "emotions.",
+          "startSeconds": 58.78,
+          "endSeconds": 60.04,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "layoutMode": "phrase-block",
+      "startSeconds": 59.72,
+      "endSeconds": 67.42,
+      "words": [
+        {
+          "id": "w133",
+          "text": "Like",
+          "startSeconds": 59.72,
+          "endSeconds": 60.3,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w134",
+          "text": "the",
+          "startSeconds": 60.3,
+          "endSeconds": 60.58,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w135",
+          "text": "model",
+          "startSeconds": 60.58,
+          "endSeconds": 60.98,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w136",
+          "text": "isn't",
+          "startSeconds": 60.98,
+          "endSeconds": 61.34,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w137",
+          "text": "actually",
+          "startSeconds": 61.34,
+          "endSeconds": 61.96,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w138",
+          "text": "feeling",
+          "startSeconds": 61.96,
+          "endSeconds": 62.48,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w139",
+          "text": "anything,",
+          "startSeconds": 62.48,
+          "endSeconds": 63.3,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w140",
+          "text": "it's",
+          "startSeconds": 63.3,
+          "endSeconds": 63.5,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w141",
+          "text": "more",
+          "startSeconds": 63.5,
+          "endSeconds": 63.76,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w142",
+          "text": "like",
+          "startSeconds": 63.76,
+          "endSeconds": 64.16,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w143",
+          "text": "he's",
+          "startSeconds": 64.16,
+          "endSeconds": 64.66,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w144",
+          "text": "playing",
+          "startSeconds": 64.66,
+          "endSeconds": 65.04,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w145",
+          "text": "a",
+          "startSeconds": 65.04,
+          "endSeconds": 65.24,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w146",
+          "text": "character",
+          "startSeconds": 65.24,
+          "endSeconds": 65.72,
+          "modularScaleLevel": 2,
+          "fontWeight": "Bold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w147",
+          "text": "who",
+          "startSeconds": 65.5,
+          "endSeconds": 66.1,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w148",
+          "text": "has",
+          "startSeconds": 66.1,
+          "endSeconds": 66.58,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w149",
+          "text": "feelings.",
+          "startSeconds": 66.58,
+          "endSeconds": 67.42,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "layoutMode": "phrase-block",
+      "startSeconds": 66.82,
+      "endSeconds": 74.48,
+      "words": [
+        {
+          "id": "w150",
+          "text": "It's",
+          "startSeconds": 66.82,
+          "endSeconds": 67.76,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w151",
+          "text": "like",
+          "startSeconds": 67.76,
+          "endSeconds": 68.02,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w152",
+          "text": "when",
+          "startSeconds": 68.02,
+          "endSeconds": 68.22,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w153",
+          "text": "an",
+          "startSeconds": 68.22,
+          "endSeconds": 68.32,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w154",
+          "text": "author",
+          "startSeconds": 68.32,
+          "endSeconds": 68.76,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "smooth",
+          "italic": true
+        },
+        {
+          "id": "w155",
+          "text": "writes",
+          "startSeconds": 68.76,
+          "endSeconds": 69.1,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w156",
+          "text": "a",
+          "startSeconds": 69.1,
+          "endSeconds": 69.24,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w157",
+          "text": "character",
+          "startSeconds": 69.24,
+          "endSeconds": 69.62,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "smooth",
+          "italic": true
+        },
+        {
+          "id": "w158",
+          "text": "who's",
+          "startSeconds": 69.62,
+          "endSeconds": 69.94,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w159",
+          "text": "scared,",
+          "startSeconds": 69.94,
+          "endSeconds": 70.64,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "float"
+        },
+        {
+          "id": "w160",
+          "text": "the",
+          "startSeconds": 70.64,
+          "endSeconds": 70.86,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w161",
+          "text": "author",
+          "startSeconds": 70.86,
+          "endSeconds": 71.24,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w162",
+          "text": "isn't",
+          "startSeconds": 71.24,
+          "endSeconds": 71.68,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w163",
+          "text": "scared,",
+          "startSeconds": 71.68,
+          "endSeconds": 72.4,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "float"
+        },
+        {
+          "id": "w164",
+          "text": "but",
+          "startSeconds": 72.02,
+          "endSeconds": 72.58,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w165",
+          "text": "the",
+          "startSeconds": 72.58,
+          "endSeconds": 72.84,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w166",
+          "text": "character",
+          "startSeconds": 72.84,
+          "endSeconds": 73.3,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "smooth",
+          "italic": true
+        },
+        {
+          "id": "w167",
+          "text": "is,",
+          "startSeconds": 73.3,
+          "endSeconds": 73.84,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w168",
+          "text": "you",
+          "startSeconds": 73.84,
+          "endSeconds": 73.98,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w169",
+          "text": "know?",
+          "startSeconds": 73.98,
+          "endSeconds": 74.48,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "layoutMode": "phrase-block",
+      "startSeconds": 74.48,
+      "endSeconds": 80.54,
+      "words": [
+        {
+          "id": "w170",
+          "text": "So",
+          "startSeconds": 74.48,
+          "endSeconds": 74.88,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w171",
+          "text": "next",
+          "startSeconds": 74.88,
+          "endSeconds": 75.38,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w172",
+          "text": "time",
+          "startSeconds": 75.38,
+          "endSeconds": 75.7,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w173",
+          "text": "Claude",
+          "startSeconds": 75.7,
+          "endSeconds": 76.02,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "snappy",
+          "italic": true
+        },
+        {
+          "id": "w174",
+          "text": "apologizes",
+          "startSeconds": 76.02,
+          "endSeconds": 76.72,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w175",
+          "text": "to",
+          "startSeconds": 76.72,
+          "endSeconds": 76.96,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w176",
+          "text": "you",
+          "startSeconds": 76.96,
+          "endSeconds": 77.14,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w177",
+          "text": "for",
+          "startSeconds": 77.14,
+          "endSeconds": 77.3,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w178",
+          "text": "being",
+          "startSeconds": 77.3,
+          "endSeconds": 77.58,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w179",
+          "text": "slow,",
+          "startSeconds": 77.58,
+          "endSeconds": 78.4,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "float"
+        },
+        {
+          "id": "w180",
+          "text": "he's",
+          "startSeconds": 78.4,
+          "endSeconds": 78.66,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w181",
+          "text": "basically",
+          "startSeconds": 78.66,
+          "endSeconds": 79.26,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w182",
+          "text": "method",
+          "startSeconds": 79.26,
+          "endSeconds": 79.7,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w183",
+          "text": "acting.",
+          "startSeconds": 79.7,
+          "endSeconds": 80.54,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "layoutMode": "phrase-block",
+      "startSeconds": 80.02,
+      "endSeconds": 82.28,
+      "words": [
+        {
+          "id": "w184",
+          "text": "That's",
+          "startSeconds": 80.02,
+          "endSeconds": 81.08,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w185",
+          "text": "the",
+          "startSeconds": 81.08,
+          "endSeconds": 81.28,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "snappy"
+        },
+        {
+          "id": "w186",
+          "text": "tea",
+          "startSeconds": 81.28,
+          "endSeconds": 81.44,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w187",
+          "text": "for",
+          "startSeconds": 81.44,
+          "endSeconds": 81.58,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w188",
+          "text": "today.",
+          "startSeconds": 81.58,
+          "endSeconds": 82.28,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "layoutMode": "phrase-block",
+      "startSeconds": 82.52,
+      "endSeconds": 89.04,
+      "words": [
+        {
+          "id": "w189",
+          "text": "Hit",
+          "startSeconds": 82.52,
+          "endSeconds": 82.6,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w190",
+          "text": "that",
+          "startSeconds": 82.6,
+          "endSeconds": 82.82,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w191",
+          "text": "like",
+          "startSeconds": 82.82,
+          "endSeconds": 83.02,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "snappy"
+        },
+        {
+          "id": "w192",
+          "text": "button",
+          "startSeconds": 83.02,
+          "endSeconds": 83.42,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "snappy"
+        },
+        {
+          "id": "w193",
+          "text": "and",
+          "startSeconds": 83.42,
+          "endSeconds": 83.72,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w194",
+          "text": "smash",
+          "startSeconds": 83.72,
+          "endSeconds": 84.24,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "aggressive"
+        },
+        {
+          "id": "w195",
+          "text": "that",
+          "startSeconds": 84.24,
+          "endSeconds": 84.48,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w196",
+          "text": "subscribe",
+          "startSeconds": 84.48,
+          "endSeconds": 84.9,
+          "modularScaleLevel": 3,
+          "fontWeight": "Black",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "aggressive"
+        },
+        {
+          "id": "w197",
+          "text": "if",
+          "startSeconds": 84.9,
+          "endSeconds": 85.22,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w198",
+          "text": "you",
+          "startSeconds": 85.22,
+          "endSeconds": 85.38,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w199",
+          "text": "want",
+          "startSeconds": 85.38,
+          "endSeconds": 85.62,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w200",
+          "text": "more",
+          "startSeconds": 85.62,
+          "endSeconds": 86,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w201",
+          "text": "AI",
+          "startSeconds": 86,
+          "endSeconds": 86.4,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "snappy"
+        },
+        {
+          "id": "w202",
+          "text": "stuff",
+          "startSeconds": 86.4,
+          "endSeconds": 86.76,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w203",
+          "text": "that",
+          "startSeconds": 86.76,
+          "endSeconds": 87.06,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w204",
+          "text": "won't",
+          "startSeconds": 87.06,
+          "endSeconds": 87.5,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w205",
+          "text": "make",
+          "startSeconds": 87.5,
+          "endSeconds": 87.82,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w206",
+          "text": "you",
+          "startSeconds": 87.3,
+          "endSeconds": 88.02,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w207",
+          "text": "fall",
+          "startSeconds": 88.02,
+          "endSeconds": 88.24,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w208",
+          "text": "asleep.",
+          "startSeconds": 88.24,
+          "endSeconds": 89.04,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FF6B6B",
+          "intent": "float"
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "layoutMode": "phrase-block",
+      "startSeconds": 88.72,
+      "endSeconds": 95.16,
+      "words": [
+        {
+          "id": "w209",
+          "text": "Stay",
+          "startSeconds": 88.72,
+          "endSeconds": 89.32,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "smooth"
+        },
+        {
+          "id": "w210",
+          "text": "curious,",
+          "startSeconds": 89.32,
+          "endSeconds": 90.18,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w211",
+          "text": "stay",
+          "startSeconds": 90.18,
+          "endSeconds": 90.44,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "smooth"
+        },
+        {
+          "id": "w212",
+          "text": "weird,",
+          "startSeconds": 90.44,
+          "endSeconds": 91.16,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FFD700",
+          "intent": "float",
+          "italic": true
+        },
+        {
+          "id": "w213",
+          "text": "and",
+          "startSeconds": 91.16,
+          "endSeconds": 91.3,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w214",
+          "text": "remember,",
+          "startSeconds": 91.3,
+          "endSeconds": 92.16,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w215",
+          "text": "your",
+          "startSeconds": 92.16,
+          "endSeconds": 92.38,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w216",
+          "text": "AI",
+          "startSeconds": 92.38,
+          "endSeconds": 92.84,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#FFD700",
+          "intent": "snappy"
+        },
+        {
+          "id": "w217",
+          "text": "might",
+          "startSeconds": 92.84,
+          "endSeconds": 93.2,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w218",
+          "text": "be",
+          "startSeconds": 93.2,
+          "endSeconds": 93.44,
+          "modularScaleLevel": -1,
+          "fontWeight": "Regular",
+          "fontFamily": "Outfit",
+          "color": "#A0A0A0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w219",
+          "text": "more",
+          "startSeconds": 93.44,
+          "endSeconds": 93.68,
+          "modularScaleLevel": 1,
+          "fontWeight": "SemiBold",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "snappy"
+        },
+        {
+          "id": "w220",
+          "text": "dramatic",
+          "startSeconds": 93.68,
+          "endSeconds": 94.22,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "aggressive",
+          "italic": true
+        },
+        {
+          "id": "w221",
+          "text": "than",
+          "startSeconds": 94.22,
+          "endSeconds": 94.54,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w222",
+          "text": "your",
+          "startSeconds": 94.54,
+          "endSeconds": 94.72,
+          "modularScaleLevel": 0,
+          "fontWeight": "Medium",
+          "fontFamily": "Outfit",
+          "color": "#E0E0E0",
+          "intent": "smooth"
+        },
+        {
+          "id": "w223",
+          "text": "ex.",
+          "startSeconds": 94.72,
+          "endSeconds": 95.16,
+          "modularScaleLevel": 2,
+          "fontWeight": "Black",
+          "fontFamily": "Playfair Display",
+          "color": "#FF6B6B",
+          "intent": "aggressive",
+          "italic": true
+        }
+      ]
+    }
+  ]
+}

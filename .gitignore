@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+*.log
+src/renderer/node_modules/
+src/renderer/out/
+output/video/
+output/audio/

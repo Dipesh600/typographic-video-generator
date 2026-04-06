@@ -1,0 +1,1760 @@
+{
+  "text": " Yo, yo, yo! What's up, fam? Alex here, and today's topic is gonna blow your mind. So, Anthropic, the people who made my boy Claude, they did something crazy. They literally cracked open an AI's brain and looked inside. And guess what they found? Functional emotions, like real neural patterns that light up when you're sad, scared, or whatever. So here's the tea. When someone told Claude they were going to take a dangerous dose of medicine, his afraid neurons went off. When someone was sad, his loving neurons activated. But wait, there's more! They gave Claude an impossible coding task. He tried, he failed, he tried again, and you know what happened? His desperation neurons went maximum overdrive, and he literally started cheating to solve it. They're calling it functional emotions. Like the model isn't actually feeling anything, it's more like he's playing a character who has feelings. It's like when an author writes a character who's scared, the author isn't scared, but the character is, you know? So next time Claude apologizes to you for being slow, he's basically method acting. That's the tea for today. Hit that like button and smash that subscribe if you want more AI stuff that won't make you fall asleep. Stay curious, stay weird, and remember, your AI might be more dramatic than your ex.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0,
+      "end": 6.72,
+      "text": " Yo, yo, yo! What's up, fam? Alex here, and today's topic is gonna blow your mind.",
+      "tokens": [
+        50365,
+        7616,
+        11,
+        5290,
+        11,
+        5290,
+        0,
+        708,
+        311,
+        493,
+        11,
+        1087,
+        30,
+        5202,
+        510,
+        11,
+        293,
+        965,
+        311,
+        4829,
+        307,
+        799,
+        6327,
+        428,
+        1575,
+        13,
+        50701
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09925708,
+      "compression_ratio": 1.4393306,
+      "no_speech_prob": 0.0017543847
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 7.42,
+      "end": 14.78,
+      "text": " So, Anthropic, the people who made my boy Claude, they did something crazy. They literally cracked",
+      "tokens": [
+        50736,
+        407,
+        11,
+        12727,
+        39173,
+        11,
+        264,
+        561,
+        567,
+        1027,
+        452,
+        3237,
+        12947,
+        2303,
+        11,
+        436,
+        630,
+        746,
+        3219,
+        13,
+        814,
+        3736,
+        25140,
+        51104
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09925708,
+      "compression_ratio": 1.4393306,
+      "no_speech_prob": 0.0017543847
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 14.78,
+      "end": 21.42,
+      "text": " open an AI's brain and looked inside. And guess what they found? Functional emotions,",
+      "tokens": [
+        51104,
+        1269,
+        364,
+        7318,
+        311,
+        3567,
+        293,
+        2956,
+        1854,
+        13,
+        400,
+        2041,
+        437,
+        436,
+        1352,
+        30,
+        11166,
+        41048,
+        8462,
+        11,
+        51436
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09925708,
+      "compression_ratio": 1.4393306,
+      "no_speech_prob": 0.0017543847
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 21.98,
+      "end": 27.14,
+      "text": " like real neural patterns that light up when you're sad, scared, or whatever.",
+      "tokens": [
+        51464,
+        411,
+        957,
+        18161,
+        8294,
+        300,
+        1442,
+        493,
+        562,
+        291,
+        434,
+        4227,
+        11,
+        5338,
+        11,
+        420,
+        2035,
+        13,
+        51722
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09925708,
+      "compression_ratio": 1.4393306,
+      "no_speech_prob": 0.0017543847
+    },
+    {
+      "id": 4,
+      "seek": 2714,
+      "start": 27.7,
+      "end": 28.66,
+      "text": " So here's the tea.",
+      "tokens": [
+        50393,
+        407,
+        510,
+        311,
+        264,
+        5817,
+        13,
+        50441
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13361916,
+      "compression_ratio": 1.6175299,
+      "no_speech_prob": 0.0035929852
+    },
+    {
+      "id": 5,
+      "seek": 2714,
+      "start": 29.02,
+      "end": 32.78,
+      "text": " When someone told Claude they were going to take a dangerous dose of medicine,",
+      "tokens": [
+        50459,
+        1133,
+        1580,
+        1907,
+        12947,
+        2303,
+        436,
+        645,
+        516,
+        281,
+        747,
+        257,
+        5795,
+        14041,
+        295,
+        7195,
+        11,
+        50647
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13361916,
+      "compression_ratio": 1.6175299,
+      "no_speech_prob": 0.0035929852
+    },
+    {
+      "id": 6,
+      "seek": 2714,
+      "start": 33.22,
+      "end": 36.04,
+      "text": " his afraid neurons went off.",
+      "tokens": [
+        50669,
+        702,
+        4638,
+        22027,
+        1437,
+        766,
+        13,
+        50810
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13361916,
+      "compression_ratio": 1.6175299,
+      "no_speech_prob": 0.0035929852
+    },
+    {
+      "id": 7,
+      "seek": 2714,
+      "start": 36.04,
+      "end": 40,
+      "text": " When someone was sad, his loving neurons activated.",
+      "tokens": [
+        50810,
+        1133,
+        1580,
+        390,
+        4227,
+        11,
+        702,
+        9344,
+        22027,
+        18157,
+        13,
+        51008
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13361916,
+      "compression_ratio": 1.6175299,
+      "no_speech_prob": 0.0035929852
+    },
+    {
+      "id": 8,
+      "seek": 2714,
+      "start": 40.48,
+      "end": 41.8,
+      "text": " But wait, there's more!",
+      "tokens": [
+        51032,
+        583,
+        1699,
+        11,
+        456,
+        311,
+        544,
+        0,
+        51098
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13361916,
+      "compression_ratio": 1.6175299,
+      "no_speech_prob": 0.0035929852
+    },
+    {
+      "id": 9,
+      "seek": 2714,
+      "start": 42.26,
+      "end": 45.04,
+      "text": " They gave Claude an impossible coding task.",
+      "tokens": [
+        51121,
+        814,
+        2729,
+        12947,
+        2303,
+        364,
+        6243,
+        17720,
+        5633,
+        13,
+        51260
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13361916,
+      "compression_ratio": 1.6175299,
+      "no_speech_prob": 0.0035929852
+    },
+    {
+      "id": 10,
+      "seek": 2714,
+      "start": 45.42,
+      "end": 49.5,
+      "text": " He tried, he failed, he tried again, and you know what happened?",
+      "tokens": [
+        51279,
+        634,
+        3031,
+        11,
+        415,
+        7612,
+        11,
+        415,
+        3031,
+        797,
+        11,
+        293,
+        291,
+        458,
+        437,
+        2011,
+        30,
+        51483
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13361916,
+      "compression_ratio": 1.6175299,
+      "no_speech_prob": 0.0035929852
+    },
+    {
+      "id": 11,
+      "seek": 2714,
+      "start": 49.84,
+      "end": 53.62,
+      "text": " His desperation neurons went maximum overdrive,",
+      "tokens": [
+        51500,
+        2812,
+        48980,
+        22027,
+        1437,
+        6674,
+        19853,
+        8003,
+        11,
+        51689
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13361916,
+      "compression_ratio": 1.6175299,
+      "no_speech_prob": 0.0035929852
+    },
+    {
+      "id": 12,
+      "seek": 2714,
+      "start": 53.82,
+      "end": 56.96,
+      "text": " and he literally started cheating to solve it.",
+      "tokens": [
+        51699,
+        293,
+        415,
+        3736,
+        1409,
+        18309,
+        281,
+        5039,
+        309,
+        13,
+        51856
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13361916,
+      "compression_ratio": 1.6175299,
+      "no_speech_prob": 0.0035929852
+    },
+    {
+      "id": 13,
+      "seek": 5714,
+      "start": 57.14,
+      "end": 60.22,
+      "text": " They're calling it functional emotions.",
+      "tokens": [
+        50365,
+        814,
+        434,
+        5141,
+        309,
+        11745,
+        8462,
+        13,
+        50519
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15129644,
+      "compression_ratio": 1.6444445,
+      "no_speech_prob": 0.00082940556
+    },
+    {
+      "id": 14,
+      "seek": 5714,
+      "start": 60.22,
+      "end": 65.72,
+      "text": " Like the model isn't actually feeling anything, it's more like he's playing a character",
+      "tokens": [
+        50519,
+        1743,
+        264,
+        2316,
+        1943,
+        380,
+        767,
+        2633,
+        1340,
+        11,
+        309,
+        311,
+        544,
+        411,
+        415,
+        311,
+        2433,
+        257,
+        2517,
+        50794
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15129644,
+      "compression_ratio": 1.6444445,
+      "no_speech_prob": 0.00082940556
+    },
+    {
+      "id": 15,
+      "seek": 5714,
+      "start": 65.72,
+      "end": 67.32,
+      "text": " who has feelings.",
+      "tokens": [
+        50794,
+        567,
+        575,
+        6640,
+        13,
+        50874
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15129644,
+      "compression_ratio": 1.6444445,
+      "no_speech_prob": 0.00082940556
+    },
+    {
+      "id": 16,
+      "seek": 5714,
+      "start": 67.32,
+      "end": 72.52,
+      "text": " It's like when an author writes a character who's scared, the author isn't scared,",
+      "tokens": [
+        50874,
+        467,
+        311,
+        411,
+        562,
+        364,
+        3793,
+        13657,
+        257,
+        2517,
+        567,
+        311,
+        5338,
+        11,
+        264,
+        3793,
+        1943,
+        380,
+        5338,
+        11,
+        51134
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15129644,
+      "compression_ratio": 1.6444445,
+      "no_speech_prob": 0.00082940556
+    },
+    {
+      "id": 17,
+      "seek": 5714,
+      "start": 72.52,
+      "end": 74.74,
+      "text": " but the character is, you know?",
+      "tokens": [
+        51134,
+        457,
+        264,
+        2517,
+        307,
+        11,
+        291,
+        458,
+        30,
+        51245
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15129644,
+      "compression_ratio": 1.6444445,
+      "no_speech_prob": 0.00082940556
+    },
+    {
+      "id": 18,
+      "seek": 5714,
+      "start": 74.74,
+      "end": 80.52,
+      "text": " So next time Claude apologizes to you for being slow, he's basically method acting.",
+      "tokens": [
+        51245,
+        407,
+        958,
+        565,
+        12947,
+        2303,
+        9472,
+        5660,
+        281,
+        291,
+        337,
+        885,
+        2964,
+        11,
+        415,
+        311,
+        1936,
+        3170,
+        6577,
+        13,
+        51534
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15129644,
+      "compression_ratio": 1.6444445,
+      "no_speech_prob": 0.00082940556
+    },
+    {
+      "id": 19,
+      "seek": 5714,
+      "start": 80.52,
+      "end": 82.52,
+      "text": " That's the tea for today.",
+      "tokens": [
+        51534,
+        663,
+        311,
+        264,
+        5817,
+        337,
+        965,
+        13,
+        51634
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15129644,
+      "compression_ratio": 1.6444445,
+      "no_speech_prob": 0.00082940556
+    },
+    {
+      "id": 20,
+      "seek": 8252,
+      "start": 82.52,
+      "end": 87.8,
+      "text": " Hit that like button and smash that subscribe if you want more AI stuff that won't make",
+      "tokens": [
+        50365,
+        9217,
+        300,
+        411,
+        2960,
+        293,
+        17960,
+        300,
+        3022,
+        498,
+        291,
+        528,
+        544,
+        7318,
+        1507,
+        300,
+        1582,
+        380,
+        652,
+        50629
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.12227998,
+      "compression_ratio": 1.3597122,
+      "no_speech_prob": 0.07558735
+    },
+    {
+      "id": 21,
+      "seek": 8252,
+      "start": 87.8,
+      "end": 89.22,
+      "text": " you fall asleep.",
+      "tokens": [
+        50629,
+        291,
+        2100,
+        11039,
+        13,
+        50700
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.12227998,
+      "compression_ratio": 1.3597122,
+      "no_speech_prob": 0.07558735
+    },
+    {
+      "id": 22,
+      "seek": 8252,
+      "start": 89.22,
+      "end": 95.14,
+      "text": " Stay curious, stay weird, and remember, your AI might be more dramatic than your ex.",
+      "tokens": [
+        50700,
+        8691,
+        6369,
+        11,
+        1754,
+        3657,
+        11,
+        293,
+        1604,
+        11,
+        428,
+        7318,
+        1062,
+        312,
+        544,
+        12023,
+        813,
+        428,
+        454,
+        13,
+        50996
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.12227998,
+      "compression_ratio": 1.3597122,
+      "no_speech_prob": 0.07558735
+    }
+  ],
+  "words": [
+    {
+      "word": "Yo,",
+      "start": 0.1,
+      "end": 0.36
+    },
+    {
+      "word": "yo,",
+      "start": 0.36,
+      "end": 0.72
+    },
+    {
+      "word": "yo!",
+      "start": 0.72,
+      "end": 0.9
+    },
+    {
+      "word": "What's",
+      "start": 0.9,
+      "end": 1.48
+    },
+    {
+      "word": "up,",
+      "start": 1.48,
+      "end": 1.72
+    },
+    {
+      "word": "fam?",
+      "start": 1.72,
+      "end": 2.2
+    },
+    {
+      "word": "Alex",
+      "start": 2.2,
+      "end": 2.66
+    },
+    {
+      "word": "here,",
+      "start": 2.66,
+      "end": 2.98
+    },
+    {
+      "word": "and",
+      "start": 2.98,
+      "end": 3.4
+    },
+    {
+      "word": "today's",
+      "start": 3.4,
+      "end": 3.9
+    },
+    {
+      "word": "topic",
+      "start": 3.9,
+      "end": 4.24
+    },
+    {
+      "word": "is",
+      "start": 4.24,
+      "end": 4.74
+    },
+    {
+      "word": "gonna",
+      "start": 4.74,
+      "end": 5.02
+    },
+    {
+      "word": "blow",
+      "start": 5.02,
+      "end": 5.7
+    },
+    {
+      "word": "your",
+      "start": 5.7,
+      "end": 6.22
+    },
+    {
+      "word": "mind.",
+      "start": 6.22,
+      "end": 7.2
+    },
+    {
+      "word": "So,",
+      "start": 7.46,
+      "end": 7.92
+    },
+    {
+      "word": "Anthropic,",
+      "start": 7.92,
+      "end": 8.72
+    },
+    {
+      "word": "the",
+      "start": 8.72,
+      "end": 9.06
+    },
+    {
+      "word": "people",
+      "start": 9.06,
+      "end": 9.38
+    },
+    {
+      "word": "who",
+      "start": 9.38,
+      "end": 9.56
+    },
+    {
+      "word": "made",
+      "start": 9.56,
+      "end": 9.86
+    },
+    {
+      "word": "my",
+      "start": 9.86,
+      "end": 10.1
+    },
+    {
+      "word": "boy",
+      "start": 10.1,
+      "end": 10.36
+    },
+    {
+      "word": "Claude,",
+      "start": 10.36,
+      "end": 11.08
+    },
+    {
+      "word": "they",
+      "start": 11.08,
+      "end": 11.4
+    },
+    {
+      "word": "did",
+      "start": 11.4,
+      "end": 11.6
+    },
+    {
+      "word": "something",
+      "start": 11.6,
+      "end": 12.16
+    },
+    {
+      "word": "crazy.",
+      "start": 12.16,
+      "end": 13.72
+    },
+    {
+      "word": "They",
+      "start": 13.72,
+      "end": 13.84
+    },
+    {
+      "word": "literally",
+      "start": 13.84,
+      "end": 14.26
+    },
+    {
+      "word": "cracked",
+      "start": 14.26,
+      "end": 14.76
+    },
+    {
+      "word": "open",
+      "start": 14.28,
+      "end": 15.22
+    },
+    {
+      "word": "an",
+      "start": 15.22,
+      "end": 15.46
+    },
+    {
+      "word": "AI's",
+      "start": 15.46,
+      "end": 15.94
+    },
+    {
+      "word": "brain",
+      "start": 15.94,
+      "end": 16.4
+    },
+    {
+      "word": "and",
+      "start": 16.4,
+      "end": 16.78
+    },
+    {
+      "word": "looked",
+      "start": 16.78,
+      "end": 17.16
+    },
+    {
+      "word": "inside.",
+      "start": 17.16,
+      "end": 18.14
+    },
+    {
+      "word": "And",
+      "start": 18.14,
+      "end": 18.42
+    },
+    {
+      "word": "guess",
+      "start": 18.42,
+      "end": 18.82
+    },
+    {
+      "word": "what",
+      "start": 18.82,
+      "end": 19
+    },
+    {
+      "word": "they",
+      "start": 19,
+      "end": 19.16
+    },
+    {
+      "word": "found?",
+      "start": 19.16,
+      "end": 20.08
+    },
+    {
+      "word": "Functional",
+      "start": 20.08,
+      "end": 20.56
+    },
+    {
+      "word": "emotions,",
+      "start": 20.56,
+      "end": 21.3
+    },
+    {
+      "word": "like",
+      "start": 22,
+      "end": 22.26
+    },
+    {
+      "word": "real",
+      "start": 22.26,
+      "end": 22.92
+    },
+    {
+      "word": "neural",
+      "start": 22.92,
+      "end": 23.38
+    },
+    {
+      "word": "patterns",
+      "start": 23.38,
+      "end": 23.9
+    },
+    {
+      "word": "that",
+      "start": 23.9,
+      "end": 24.14
+    },
+    {
+      "word": "light",
+      "start": 24.14,
+      "end": 24.48
+    },
+    {
+      "word": "up",
+      "start": 24.48,
+      "end": 24.74
+    },
+    {
+      "word": "when",
+      "start": 24.74,
+      "end": 24.94
+    },
+    {
+      "word": "you're",
+      "start": 24.94,
+      "end": 25.14
+    },
+    {
+      "word": "sad,",
+      "start": 25.14,
+      "end": 25.96
+    },
+    {
+      "word": "scared,",
+      "start": 25.96,
+      "end": 26.3
+    },
+    {
+      "word": "or",
+      "start": 26.3,
+      "end": 26.72
+    },
+    {
+      "word": "whatever.",
+      "start": 26.72,
+      "end": 27.62
+    },
+    {
+      "word": "So",
+      "start": 27.2,
+      "end": 27.94
+    },
+    {
+      "word": "here's",
+      "start": 27.94,
+      "end": 28.24
+    },
+    {
+      "word": "the",
+      "start": 28.24,
+      "end": 28.44
+    },
+    {
+      "word": "tea.",
+      "start": 28.44,
+      "end": 29.04
+    },
+    {
+      "word": "When",
+      "start": 29.08,
+      "end": 29.18
+    },
+    {
+      "word": "someone",
+      "start": 29.18,
+      "end": 29.48
+    },
+    {
+      "word": "told",
+      "start": 29.48,
+      "end": 29.86
+    },
+    {
+      "word": "Claude",
+      "start": 29.86,
+      "end": 30.18
+    },
+    {
+      "word": "they",
+      "start": 30.18,
+      "end": 30.42
+    },
+    {
+      "word": "were",
+      "start": 30.42,
+      "end": 30.58
+    },
+    {
+      "word": "going",
+      "start": 30.58,
+      "end": 30.7
+    },
+    {
+      "word": "to",
+      "start": 30.7,
+      "end": 30.78
+    },
+    {
+      "word": "take",
+      "start": 30.78,
+      "end": 31.04
+    },
+    {
+      "word": "a",
+      "start": 31.04,
+      "end": 31.18
+    },
+    {
+      "word": "dangerous",
+      "start": 31.18,
+      "end": 31.78
+    },
+    {
+      "word": "dose",
+      "start": 31.78,
+      "end": 32.14
+    },
+    {
+      "word": "of",
+      "start": 32.14,
+      "end": 32.38
+    },
+    {
+      "word": "medicine,",
+      "start": 32.38,
+      "end": 33.24
+    },
+    {
+      "word": "his",
+      "start": 33.22,
+      "end": 33.58
+    },
+    {
+      "word": "afraid",
+      "start": 33.58,
+      "end": 34.42
+    },
+    {
+      "word": "neurons",
+      "start": 34.42,
+      "end": 35
+    },
+    {
+      "word": "went",
+      "start": 35,
+      "end": 35.38
+    },
+    {
+      "word": "off.",
+      "start": 35.38,
+      "end": 36.5
+    },
+    {
+      "word": "When",
+      "start": 35.54,
+      "end": 36.58
+    },
+    {
+      "word": "someone",
+      "start": 36.58,
+      "end": 36.98
+    },
+    {
+      "word": "was",
+      "start": 36.98,
+      "end": 37.24
+    },
+    {
+      "word": "sad,",
+      "start": 37.24,
+      "end": 37.94
+    },
+    {
+      "word": "his",
+      "start": 37.94,
+      "end": 38.24
+    },
+    {
+      "word": "loving",
+      "start": 38.24,
+      "end": 38.88
+    },
+    {
+      "word": "neurons",
+      "start": 38.88,
+      "end": 39.42
+    },
+    {
+      "word": "activated.",
+      "start": 39.42,
+      "end": 40.48
+    },
+    {
+      "word": "But",
+      "start": 40.5,
+      "end": 40.62
+    },
+    {
+      "word": "wait,",
+      "start": 40.62,
+      "end": 41.04
+    },
+    {
+      "word": "there's",
+      "start": 41.04,
+      "end": 41.44
+    },
+    {
+      "word": "more!",
+      "start": 41.44,
+      "end": 42.28
+    },
+    {
+      "word": "They",
+      "start": 42.3,
+      "end": 42.42
+    },
+    {
+      "word": "gave",
+      "start": 42.42,
+      "end": 42.74
+    },
+    {
+      "word": "Claude",
+      "start": 42.74,
+      "end": 43.14
+    },
+    {
+      "word": "an",
+      "start": 43.14,
+      "end": 43.44
+    },
+    {
+      "word": "impossible",
+      "start": 43.44,
+      "end": 44.18
+    },
+    {
+      "word": "coding",
+      "start": 44.18,
+      "end": 44.56
+    },
+    {
+      "word": "task.",
+      "start": 44.56,
+      "end": 45.52
+    },
+    {
+      "word": "He",
+      "start": 45.42,
+      "end": 45.54
+    },
+    {
+      "word": "tried,",
+      "start": 45.54,
+      "end": 46.3
+    },
+    {
+      "word": "he",
+      "start": 46.3,
+      "end": 46.42
+    },
+    {
+      "word": "failed,",
+      "start": 46.42,
+      "end": 47.3
+    },
+    {
+      "word": "he",
+      "start": 47.3,
+      "end": 47.4
+    },
+    {
+      "word": "tried",
+      "start": 47.4,
+      "end": 47.68
+    },
+    {
+      "word": "again,",
+      "start": 47.68,
+      "end": 48.14
+    },
+    {
+      "word": "and",
+      "start": 48.14,
+      "end": 48.62
+    },
+    {
+      "word": "you",
+      "start": 48.62,
+      "end": 48.8
+    },
+    {
+      "word": "know",
+      "start": 48.8,
+      "end": 48.94
+    },
+    {
+      "word": "what",
+      "start": 48.94,
+      "end": 49.14
+    },
+    {
+      "word": "happened?",
+      "start": 49.14,
+      "end": 49.98
+    },
+    {
+      "word": "His",
+      "start": 49.9,
+      "end": 50.16
+    },
+    {
+      "word": "desperation",
+      "start": 50.16,
+      "end": 51.02
+    },
+    {
+      "word": "neurons",
+      "start": 51.02,
+      "end": 51.56
+    },
+    {
+      "word": "went",
+      "start": 51.56,
+      "end": 51.92
+    },
+    {
+      "word": "maximum",
+      "start": 51.92,
+      "end": 52.76
+    },
+    {
+      "word": "overdrive,",
+      "start": 52.76,
+      "end": 53.92
+    },
+    {
+      "word": "and",
+      "start": 53.88,
+      "end": 54.02
+    },
+    {
+      "word": "he",
+      "start": 54.02,
+      "end": 54.26
+    },
+    {
+      "word": "literally",
+      "start": 54.26,
+      "end": 54.78
+    },
+    {
+      "word": "started",
+      "start": 54.78,
+      "end": 55.34
+    },
+    {
+      "word": "cheating",
+      "start": 55.34,
+      "end": 55.96
+    },
+    {
+      "word": "to",
+      "start": 55.96,
+      "end": 56.38
+    },
+    {
+      "word": "solve",
+      "start": 56.38,
+      "end": 56.7
+    },
+    {
+      "word": "it.",
+      "start": 56.7,
+      "end": 57.12
+    },
+    {
+      "word": "They're",
+      "start": 57.16,
+      "end": 57.52
+    },
+    {
+      "word": "calling",
+      "start": 57.52,
+      "end": 57.9
+    },
+    {
+      "word": "it",
+      "start": 57.9,
+      "end": 58.2
+    },
+    {
+      "word": "functional",
+      "start": 58.2,
+      "end": 58.78
+    },
+    {
+      "word": "emotions.",
+      "start": 58.78,
+      "end": 60.04
+    },
+    {
+      "word": "Like",
+      "start": 59.72,
+      "end": 60.3
+    },
+    {
+      "word": "the",
+      "start": 60.3,
+      "end": 60.58
+    },
+    {
+      "word": "model",
+      "start": 60.58,
+      "end": 60.98
+    },
+    {
+      "word": "isn't",
+      "start": 60.98,
+      "end": 61.34
+    },
+    {
+      "word": "actually",
+      "start": 61.34,
+      "end": 61.96
+    },
+    {
+      "word": "feeling",
+      "start": 61.96,
+      "end": 62.48
+    },
+    {
+      "word": "anything,",
+      "start": 62.48,
+      "end": 63.3
+    },
+    {
+      "word": "it's",
+      "start": 63.3,
+      "end": 63.5
+    },
+    {
+      "word": "more",
+      "start": 63.5,
+      "end": 63.76
+    },
+    {
+      "word": "like",
+      "start": 63.76,
+      "end": 64.16
+    },
+    {
+      "word": "he's",
+      "start": 64.16,
+      "end": 64.66
+    },
+    {
+      "word": "playing",
+      "start": 64.66,
+      "end": 65.04
+    },
+    {
+      "word": "a",
+      "start": 65.04,
+      "end": 65.24
+    },
+    {
+      "word": "character",
+      "start": 65.24,
+      "end": 65.72
+    },
+    {
+      "word": "who",
+      "start": 65.5,
+      "end": 66.1
+    },
+    {
+      "word": "has",
+      "start": 66.1,
+      "end": 66.58
+    },
+    {
+      "word": "feelings.",
+      "start": 66.58,
+      "end": 67.42
+    },
+    {
+      "word": "It's",
+      "start": 66.82,
+      "end": 67.76
+    },
+    {
+      "word": "like",
+      "start": 67.76,
+      "end": 68.02
+    },
+    {
+      "word": "when",
+      "start": 68.02,
+      "end": 68.22
+    },
+    {
+      "word": "an",
+      "start": 68.22,
+      "end": 68.32
+    },
+    {
+      "word": "author",
+      "start": 68.32,
+      "end": 68.76
+    },
+    {
+      "word": "writes",
+      "start": 68.76,
+      "end": 69.1
+    },
+    {
+      "word": "a",
+      "start": 69.1,
+      "end": 69.24
+    },
+    {
+      "word": "character",
+      "start": 69.24,
+      "end": 69.62
+    },
+    {
+      "word": "who's",
+      "start": 69.62,
+      "end": 69.94
+    },
+    {
+      "word": "scared,",
+      "start": 69.94,
+      "end": 70.64
+    },
+    {
+      "word": "the",
+      "start": 70.64,
+      "end": 70.86
+    },
+    {
+      "word": "author",
+      "start": 70.86,
+      "end": 71.24
+    },
+    {
+      "word": "isn't",
+      "start": 71.24,
+      "end": 71.68
+    },
+    {
+      "word": "scared,",
+      "start": 71.68,
+      "end": 72.4
+    },
+    {
+      "word": "but",
+      "start": 72.02,
+      "end": 72.58
+    },
+    {
+      "word": "the",
+      "start": 72.58,
+      "end": 72.84
+    },
+    {
+      "word": "character",
+      "start": 72.84,
+      "end": 73.3
+    },
+    {
+      "word": "is,",
+      "start": 73.3,
+      "end": 73.84
+    },
+    {
+      "word": "you",
+      "start": 73.84,
+      "end": 73.98
+    },
+    {
+      "word": "know?",
+      "start": 73.98,
+      "end": 74.48
+    },
+    {
+      "word": "So",
+      "start": 74.48,
+      "end": 74.88
+    },
+    {
+      "word": "next",
+      "start": 74.88,
+      "end": 75.38
+    },
+    {
+      "word": "time",
+      "start": 75.38,
+      "end": 75.7
+    },
+    {
+      "word": "Claude",
+      "start": 75.7,
+      "end": 76.02
+    },
+    {
+      "word": "apologizes",
+      "start": 76.02,
+      "end": 76.72
+    },
+    {
+      "word": "to",
+      "start": 76.72,
+      "end": 76.96
+    },
+    {
+      "word": "you",
+      "start": 76.96,
+      "end": 77.14
+    },
+    {
+      "word": "for",
+      "start": 77.14,
+      "end": 77.3
+    },
+    {
+      "word": "being",
+      "start": 77.3,
+      "end": 77.58
+    },
+    {
+      "word": "slow,",
+      "start": 77.58,
+      "end": 78.4
+    },
+    {
+      "word": "he's",
+      "start": 78.4,
+      "end": 78.66
+    },
+    {
+      "word": "basically",
+      "start": 78.66,
+      "end": 79.26
+    },
+    {
+      "word": "method",
+      "start": 79.26,
+      "end": 79.7
+    },
+    {
+      "word": "acting.",
+      "start": 79.7,
+      "end": 80.54
+    },
+    {
+      "word": "That's",
+      "start": 80.02,
+      "end": 81.08
+    },
+    {
+      "word": "the",
+      "start": 81.08,
+      "end": 81.28
+    },
+    {
+      "word": "tea",
+      "start": 81.28,
+      "end": 81.44
+    },
+    {
+      "word": "for",
+      "start": 81.44,
+      "end": 81.58
+    },
+    {
+      "word": "today.",
+      "start": 81.58,
+      "end": 82.28
+    },
+    {
+      "word": "Hit",
+      "start": 82.52,
+      "end": 82.6
+    },
+    {
+      "word": "that",
+      "start": 82.6,
+      "end": 82.82
+    },
+    {
+      "word": "like",
+      "start": 82.82,
+      "end": 83.02
+    },
+    {
+      "word": "button",
+      "start": 83.02,
+      "end": 83.42
+    },
+    {
+      "word": "and",
+      "start": 83.42,
+      "end": 83.72
+    },
+    {
+      "word": "smash",
+      "start": 83.72,
+      "end": 84.24
+    },
+    {
+      "word": "that",
+      "start": 84.24,
+      "end": 84.48
+    },
+    {
+      "word": "subscribe",
+      "start": 84.48,
+      "end": 84.9
+    },
+    {
+      "word": "if",
+      "start": 84.9,
+      "end": 85.22
+    },
+    {
+      "word": "you",
+      "start": 85.22,
+      "end": 85.38
+    },
+    {
+      "word": "want",
+      "start": 85.38,
+      "end": 85.62
+    },
+    {
+      "word": "more",
+      "start": 85.62,
+      "end": 86
+    },
+    {
+      "word": "AI",
+      "start": 86,
+      "end": 86.4
+    },
+    {
+      "word": "stuff",
+      "start": 86.4,
+      "end": 86.76
+    },
+    {
+      "word": "that",
+      "start": 86.76,
+      "end": 87.06
+    },
+    {
+      "word": "won't",
+      "start": 87.06,
+      "end": 87.5
+    },
+    {
+      "word": "make",
+      "start": 87.5,
+      "end": 87.82
+    },
+    {
+      "word": "you",
+      "start": 87.3,
+      "end": 88.02
+    },
+    {
+      "word": "fall",
+      "start": 88.02,
+      "end": 88.24
+    },
+    {
+      "word": "asleep.",
+      "start": 88.24,
+      "end": 89.04
+    },
+    {
+      "word": "Stay",
+      "start": 88.72,
+      "end": 89.32
+    },
+    {
+      "word": "curious,",
+      "start": 89.32,
+      "end": 90.18
+    },
+    {
+      "word": "stay",
+      "start": 90.18,
+      "end": 90.44
+    },
+    {
+      "word": "weird,",
+      "start": 90.44,
+      "end": 91.16
+    },
+    {
+      "word": "and",
+      "start": 91.16,
+      "end": 91.3
+    },
+    {
+      "word": "remember,",
+      "start": 91.3,
+      "end": 92.16
+    },
+    {
+      "word": "your",
+      "start": 92.16,
+      "end": 92.38
+    },
+    {
+      "word": "AI",
+      "start": 92.38,
+      "end": 92.84
+    },
+    {
+      "word": "might",
+      "start": 92.84,
+      "end": 93.2
+    },
+    {
+      "word": "be",
+      "start": 93.2,
+      "end": 93.44
+    },
+    {
+      "word": "more",
+      "start": 93.44,
+      "end": 93.68
+    },
+    {
+      "word": "dramatic",
+      "start": 93.68,
+      "end": 94.22
+    },
+    {
+      "word": "than",
+      "start": 94.22,
+      "end": 94.54
+    },
+    {
+      "word": "your",
+      "start": 94.54,
+      "end": 94.72
+    },
+    {
+      "word": "ex.",
+      "start": 94.72,
+      "end": 95.16
+    }
+  ]
+}
